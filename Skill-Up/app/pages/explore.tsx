@@ -1,35 +1,33 @@
-import { ImageBackground } from 'expo-image'
-import { View, Text, StyleSheet } from 'react-native'
-import coffee from "@/assets/images/coffee.png"
+import { ImageBackground } from 'expo-image';
+import { View, Text, StyleSheet } from 'react-native';
 
-
-const app = () => {
+const App = () => {
   return (
     <View style={styles.container}>
       <ImageBackground
-        source={coffee}>
-        resizeMode=`cover`
+        source={"/coffee.png"}
+        resizeMode="cover"
         style={styles.image}
-      <Text style={styles.text}>Test file</Text>
+      >
+        <Text style={styles.text}>Test file</Text>
       </ImageBackground>
-    
     </View>
-  )
-}
+  );
+};
 
-export default app
+export default App;
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
     flexDirection: 'column',
   },
-  image:{
+  image: {
     width: '100%',
     height: '100%',
     flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
+    justifyContent: 'flex-start',
+    alignItems: 'flex-start',
   },
   text: {
     color: 'white',
@@ -37,4 +35,4 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     textAlign: 'center',
   },
-})
+});

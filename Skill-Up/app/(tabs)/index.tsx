@@ -1,6 +1,7 @@
 import { ImageBackground } from 'expo-image';
 import { View, Text, StyleSheet } from 'react-native';
 
+
 const App = () => {
   return (
     <View style={styles.container}>
